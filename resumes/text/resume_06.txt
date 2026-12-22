@@ -1,0 +1,27 @@
+Arjun Menon
+Data Analyst
+
+Summary:
+Data analyst with 2 years of experience supporting customer and product reporting.
+
+Skills:
+SQL, Excel, Python, pandas, Power BI, data cleaning, descriptive statistics.
+
+Experience:
+Data Analyst, Cedar Insights (2024–Present)
+- Prepared SQL datasets for weekly product reports.
+- Used pandas to clean and combine source files.
+- Built Power BI reports for customer activity.
+
+Analyst Trainee, Cedar Insights (2023–2024)
+- Checked data quality and updated Excel trackers.
+- Assisted with monthly reporting.
+
+Education:
+B.Sc. Mathematics, University of Kerala, 2023.
+
+Strengths:
+Careful data validation, quantitative reasoning, teamwork.
+
+Gaps:
+No stated Tableau or machine learning experience.

@@ -1,0 +1,10 @@
+{
+    "model": "llama3.2:3b",
+    "temperature": 0,
+    "manually_verified_resumes": {
+        "resume_01.pdf": 0,
+        "resume_03.pdf": 0,
+        "resume_05.txt": 0
+    },
+    "total_errors": 0
+}

@@ -1,0 +1,31 @@
+Divya Nair
+Software Developer
+
+Summary:
+Software developer with 7 years of experience delivering web applications and supporting development teams.
+
+Skills:
+Python, Java, Spring Boot, SQL, MySQL, Git, REST APIs, unit testing, Agile.
+
+Experience:
+Technical Lead, Horizon Apps (2022–Present)
+- Coordinates a small development team.
+- Reviews code and supports API design.
+- Plans releases and tracks defects.
+
+Senior Developer, Horizon Apps (2019–2022)
+- Built backend services in Java and Python.
+- Integrated REST APIs with relational databases.
+- Wrote unit tests and maintained technical documentation.
+
+Developer, WebSquare (2018–2019)
+- Implemented application features and fixed bugs.
+
+Education:
+B.E. Computer Engineering, National Institute of Technology Calicut, 2018.
+
+Strengths:
+Technical leadership, backend development, communication, mentoring.
+
+Gaps:
+No stated Power BI or Tableau experience.

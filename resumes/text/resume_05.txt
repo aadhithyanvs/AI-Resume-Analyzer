@@ -1,0 +1,27 @@
+Kavya Raman
+Python Developer
+
+Summary:
+Python developer with 5 years of experience in application development and automation.
+
+Skills:
+Python, FastAPI, Django, REST APIs, PostgreSQL, Docker, Git, pytest.
+
+Experience:
+Backend Developer, BlueOak Technologies (2022–Present)
+- Developed REST endpoints using FastAPI.
+- Containerized services with Docker.
+- Added automated tests using pytest.
+
+Software Engineer, AppHarbor (2020–2022)
+- Built Django features and integrated PostgreSQL.
+- Reviewed code and investigated production defects.
+
+Education:
+B.Tech Information Technology, VIT, 2020.
+
+Strengths:
+API development, testing, collaboration, debugging.
+
+Gaps:
+No stated Kubernetes experience.

@@ -1,0 +1,27 @@
+Sanjay Rao
+Data and Reporting Associate
+
+Summary:
+Reporting professional with 3 years of experience preparing operational reports and maintaining datasets.
+
+Skills:
+Excel, SQL, Power BI, data entry, data validation, reporting, basic Python.
+
+Experience:
+Reporting Associate, ClearView Services (2023–Present)
+- Maintains weekly Excel reports and validates source data.
+- Uses SQL queries to retrieve operational information.
+- Updates Power BI visuals under analyst guidance.
+
+Operations Assistant, ClearView Services (2022–2023)
+- Consolidated spreadsheets and checked missing values.
+- Prepared recurring operational summaries.
+
+Education:
+BBA, Bharathiar University, 2022.
+
+Strengths:
+Attention to detail, reporting discipline, data validation.
+
+Gaps:
+No stated advanced Python, statistics or Tableau experience.
